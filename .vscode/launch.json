@@ -1,0 +1,44 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Scoreboard}",
+            "name": "Debug ScoreboardChecks",
+            "target": "ScoreboardChecks",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug ScoreboardChecks"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Scoreboard}",
+            "name": "Release ScoreboardChecks",
+            "target": "ScoreboardChecks",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release ScoreboardChecks"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Scoreboard}",
+            "name": "Debug ScoreboardApp",
+            "target": "ScoreboardApp",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug ScoreboardApp"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Scoreboard}",
+            "name": "Release ScoreboardApp",
+            "target": "ScoreboardApp",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release ScoreboardApp"
+        }
+    ]
+}
