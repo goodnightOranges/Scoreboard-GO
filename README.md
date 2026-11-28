@@ -1,4 +1,4 @@
-# Scoreboard
+# Scoreboard - GO
 
 A native SwiftUI scoreboard for macOS 13 and later and iOS 16 and later. Adjust either team's score, change the period, and start, pause, or reset the game clock. Settings let you choose a sport and edit the clock duration to the second. Team labels are currently HOME and AWAY. The current game is saved on the device, and a running clock accounts for time spent in the background.
 

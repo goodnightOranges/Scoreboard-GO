@@ -257,7 +257,7 @@ struct ScoreboardView: View {
             Image(systemName: "square.grid.3x3.fill")
                 .font(.system(size: 16, weight: .bold))
                 .foregroundStyle(accent)
-            Text("SCOREBOARD")
+            Text("SCOREBOARD - GO")
                 .font(.system(size: 14, weight: .black, design: .rounded))
                 .tracking(1.5)
             Spacer()
